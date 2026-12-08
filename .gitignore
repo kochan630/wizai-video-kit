@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+.omc/
+_check/
+_tmp/
+# 作業中の動画と音は入れない（大きいので）。見本の demo は tools/make_demo.sh で作り直せる
+projects/demo/
+projects/*/clips/*
+projects/*/audio/*
+projects/*/refs/*
+projects/*/keys/*
+!projects/*/*/.gitkeep
+projects/*/*.mp4
+projects/*/titles/

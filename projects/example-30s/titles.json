@@ -1,0 +1,12 @@
+[
+  {"name": "t3", "text": "空き箱が、うごきだす。", "font": "mincho", "size": 96, "x": 960, "y": 930, "color": "#FFFAF0", "spacing": 12,
+   "shadow": {"radius": 14, "color": "#281608", "strength": 1.6}},
+  {"name": "t4", "text": "おやこで作る、2時間。", "font": "mincho", "size": 96, "x": 960, "y": 930, "color": "#FFFAF0", "spacing": 12,
+   "shadow": {"radius": 14, "color": "#281608", "strength": 1.6}},
+  {"name": "t6_title", "text": "おやこ工作まつり", "font": "gothic", "size": 150, "x": 960, "y": 400, "color": "#FFFFFF", "spacing": 12,
+   "shadow": {"radius": 16, "color": "#3A1A08", "strength": 1.8}},
+  {"name": "t6_when", "text": "10月17日 10時　みなと保育園のホール", "font": "gothic", "size": 64, "x": 960, "y": 640, "color": "#FFFFFF", "spacing": 6,
+   "shadow": {"radius": 16, "color": "#3A1A08", "strength": 1.8}},
+  {"name": "t6_apply", "text": "申込は10月10日まで　園の受付へ", "font": "gothic", "size": 64, "x": 960, "y": 760, "color": "#FFE08A", "spacing": 6,
+   "shadow": {"radius": 16, "color": "#3A1A08", "strength": 1.8}}
+]

@@ -1,0 +1,16 @@
+{
+  "master": 0,
+  "cues": [
+    {"file": "music/main.mp3", "at": 0.0, "gain": -3, "in": 0, "dur": 19.0, "fi": 0.05},
+    {"file": "music/main.mp3", "at": 19.0, "gain": -6, "in": 19.0, "dur": 11.0, "fo": 1.5},
+    {"file": "sfx/box_knock.mp3", "at": 1.6, "gain": 2},
+    {"file": "sfx/box_knock.mp3", "at": 3.7, "gain": 2},
+    {"file": "sfx/gasp.mp3", "at": 4.6, "gain": -2},
+    {"file": "sfx/box_open.mp3", "at": 7.2, "gain": 0},
+    {"file": "sfx/paper_steps.mp3", "at": 8.0, "gain": -6, "dur": 2.8, "fo": 0.3},
+    {"file": "sfx/scissors.mp3", "at": 11.4, "gain": -4},
+    {"file": "sfx/kids_cheer.mp3", "at": 15.2, "gain": -3, "dur": 3.6, "fo": 0.5},
+    {"file": "sfx/wing_flap.mp3", "at": 17.4, "gain": 0},
+    {"file": "sfx/chime.mp3", "at": 19.3, "gain": -4}
+  ]
+}

@@ -1,0 +1,5 @@
+[
+  {"name": "t1", "text": "はじめまして", "font": "mincho", "size": 104, "x": 960, "y": 900, "color": "#FFFAF0", "spacing": 14,
+   "shadow": {"radius": 14, "color": "#281608", "strength": 1.6}},
+  {"name": "t2", "text": "動画づくりキット", "font": "gothic", "size": 96, "x": 960, "y": 540, "color": "#FFFFFF", "spacing": 10}
+]

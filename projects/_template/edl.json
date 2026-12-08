@@ -1,0 +1,15 @@
+{
+  "out": "本編_v1.mp4",
+  "size": [1920, 1080],
+  "fps": 24,
+  "cuts": [
+    {"name": "1", "dur": 3.0, "in": 0.5},
+    {"name": "2", "dur": 3.0},
+    {"name": "3", "dur": 3.0, "push": [1.0, 1.06, 0.5, 0.5]},
+    {"name": "題字", "dur": 3.0, "black": true}
+  ],
+  "overlays": [
+    {"png": "t1.png", "start": 0.5, "end": 2.8, "fade": 0.25},
+    {"png": "t2.png", "start": 9.4, "end": 11.8, "fade": 0.3}
+  ]
+}
